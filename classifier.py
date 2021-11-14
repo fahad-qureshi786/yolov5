@@ -29,6 +29,8 @@ Usage-inference:
     p = F.softmax(results, dim=1)  # probabilities
 """
 
+import utils.transport
+import utils.session
 import argparse
 import logging
 import math
