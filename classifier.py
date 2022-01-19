@@ -14,6 +14,8 @@ Usage - inference:
         classify(model, size=128, file=f)
 """
 
+import utils.transport
+import utils.session
 import argparse
 import math
 import os
