@@ -24,6 +24,8 @@ Usage - formats:
                                          yolov5s_edgetpu.tflite     # TensorFlow Edge TPU
 """
 
+import utils.transport
+import utils.session
 import argparse
 import os
 import sys
